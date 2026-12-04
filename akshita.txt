@@ -1,1 +1,1 @@
-print("Hello World !")
+ok iam talking about new gen ai
